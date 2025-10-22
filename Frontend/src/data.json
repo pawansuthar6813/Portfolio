@@ -1,0 +1,320 @@
+{
+    "navbar": {
+        "title": "My Portfolio",
+        "links": [
+            "Home",
+            "About",
+            "Projects",
+            "Contact"
+        ]
+    },
+    "hero": {
+        "welcomeText": "✨ Welcome to my portfolio",
+        "name": "Pawan Suthar",
+        "subtitle": "Software Developer & Problem Solver",
+        "description": "Building reliable and scalable software solutions with React, Node.js, Spring Boot, and modern technologies. Passionate about solving problems and crafting efficient solutions.",
+        "buttons": {
+            "primary": {
+                "text": "View My Work",
+                "link": "#projects"
+            },
+            "secondary": {
+                "text": "Let's Connect",
+                "link": "#contact"
+            }
+        },
+        "socials": [
+            {
+                "icon": "Github",
+                "color": "text-gray-300",
+                "link": "https://github.com/pawansuthar6813"
+            },
+            {
+                "icon": "Linkedin",
+                "color": "text-blue-400",
+                "link": "https://www.linkedin.com/in/pawan-suthar-273329348/"
+            },
+            {
+                "icon": "Mail",
+                "color": "text-pink-400",
+                "link": "mailto:pawansuthar6813@gmail.com"
+            }
+        ]
+    },
+    "about": {
+        "title": "About Me",
+        "paragraphs": [
+            "I'm a passionate B.Tech student at Maulana Azad National Institute of Technology, Bhopal, specializing in Civil Engineering but deeply interested in coding and software development.",
+            "With hands-on experience in React, Node.js, Express, and MongoDB, I've built multiple full-stack projects including a real-time Uber clone with live tracking and a feature-rich URL shortener with analytics.",
+            "I'm constantly learning, exploring new technologies, improving my problem-solving skills through coding challenges, and developing scalable, performance-oriented applications."
+        ],
+        "tags": [
+            "🎓 MANIT Bhopal",
+            "📍 Bikaner, Rajasthan"
+        ],
+        "details": {
+            "cgpa": "7.5/10",
+            "location": "Bikaner, RJ",
+            "phone": "+91 95882 25056"
+        }
+    },
+    "skills": [
+        {
+            "title": "Frontend",
+            "icon": "Code2",
+            "color": "from-blue-600 to-cyan-600",
+            "skills": [
+                "React.js",
+                "JavaScript",
+                "HTML5",
+                "CSS3",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "title": "Backend",
+            "icon": "ServerCog",
+            "color": "from-purple-600 to-indigo-600",
+            "skills": [
+                "Node.js",
+                "Express.js",
+                "Mongoose",
+                "Spring Boot",
+                "RESTful API Development",
+                "Authentication Systems",
+                "Chat Systems",
+                "Real-Time Applications",
+                "WebSockets",
+                "JWT"
+            ]
+        },
+        {
+            "title": "Database",
+            "icon": "Database",
+            "color": "from-green-600 to-emerald-600",
+            "skills": [
+                "MongoDB",
+                "PostgreSQL",
+                "Schema Design",
+                "Indexing",
+                "Queries"
+            ]
+        },
+        {
+            "title": "Tools & Others",
+            "icon": "Wrench",
+            "color": "from-pink-600 to-rose-600",
+            "skills": [
+                "Git",
+                "GitHub",
+                "Postman",
+                "OAuth 2.0",
+                "Notion"
+            ]
+        }
+    ],
+    "projects": {
+        "title": "Featured Projects",
+        "underlineGradient": "from-blue-600 to-purple-600",
+        "items": [
+            {
+                "title": "Full Stack Uber Clone",
+                "description": "Real-time ride booking platform, captain-user interaction, and dynamic fare calculation using Socket.io and GoMaps API.",
+                "tech": [
+                    "React",
+                    "Node.js",
+                    "Express",
+                    "MongoDB",
+                    "Socket.io",
+                    "JWT"
+                ],
+                "icon": "Car",
+                "link": "#",
+                "gradient": "from-blue-600 to-cyan-600",
+                "features": [
+                    "Real-time Updates",
+                    "Role Based Authentication",
+                    "Dynamic Pricing"
+                ]
+            },
+            {
+                "title": "URL Shortener Analytics",
+                "description": "Full-stack URL shortener with comprehensive analytics dashboard, role-based access control, and clickstream visualization.",
+                "tech": [
+                    "React",
+                    "Spring Boot",
+                    "MongoDB",
+                    "Chart.js",
+                    "JWT"
+                ],
+                "icon": "Link",
+                "link": "https://url-shortener-two-coral.vercel.app/",
+                "gradient": "from-purple-600 to-indigo-600",
+                "features": [
+                    "Analytics Dashboard",
+                    "Custom Codes",
+                    "User Management"
+                ]
+            }
+        ]
+    },
+    "contact": {
+        "heading": "Let's Work Together",
+        "subheading": "Have an exciting project? Let's collaborate and create something amazing.",
+        "methods": [
+            {
+                "type": "Email",
+                "icon": "Mail",
+                "color": "text-blue-400",
+                "title": "Email me directly",
+                "value": "pawansuthar6813@gmail.com",
+                "link": "mailto:pawansuthar6813@gmail.com"
+            },
+            {
+                "type": "WhatsApp",
+                "icon": "MessageCircle",
+                "color": "text-green-400",
+                "title": "Chat on WhatsApp",
+                "value": "+91 9588225056"
+            },
+            {
+                "type": "LinkedIn",
+                "icon": "Linkedin",
+                "color": "text-blue-600",
+                "title": "Connect on LinkedIn",
+                "value": "Pawan Suthar",
+                "link": "https://www.linkedin.com/in/pawan-suthar-273329348/"
+            }
+        ]
+    },
+    "dsaStats": {
+        "title": "Coding Profiles",
+        "subtitle": "Competitive Programming & Problem Solving",
+        "underlineGradient": "from-blue-600 via-purple-600 to-pink-600",
+        "platforms": [
+            {
+                "name": "LeetCode",
+                "username": "pawansuthar6813",
+                "profileUrl": "https://leetcode.com/pawansuthar6813",
+                "icon": "Code2",
+                "gradient": "from-yellow-500 to-orange-600",
+                "stats": {
+                    "totalSolved": 450,
+                    "easy": 180,
+                    "medium": 220,
+                    "hard": 50,
+                    "rank": "Guardian",
+                    "badge": "⭐"
+                }
+            },
+            {
+                "name": "GeeksforGeeks",
+                "username": "pawansuthar6813",
+                "profileUrl": "https://auth.geeksforgeeks.org/user/pawansuthar6813",
+                "icon": "Trophy",
+                "gradient": "from-green-500 to-emerald-600",
+                "stats": {
+                    "totalSolved": 320,
+                    "easy": 150,
+                    "medium": 140,
+                    "hard": 30,
+                    "rank": "Institute Rank 45",
+                    "badge": "🏆"
+                }
+            },
+            {
+                "name": "Coding Ninjas",
+                "username": "pawan_suthar",
+                "profileUrl": "https://www.codingninjas.com/studio/profile/pawan_suthar",
+                "icon": "Zap",
+                "gradient": "from-orange-500 to-red-600",
+                "stats": {
+                    "totalSolved": 280,
+                    "easy": 120,
+                    "medium": 130,
+                    "hard": 30,
+                    "rank": "Ninja",
+                    "badge": "🥷"
+                }
+            },
+            {
+                "name": "Codeforces",
+                "username": "pawan_suthar",
+                "profileUrl": "https://codeforces.com/profile/pawan_suthar",
+                "icon": "Award",
+                "gradient": "from-blue-500 to-indigo-600",
+                "stats": {
+                    "rating": 1450,
+                    "maxRating": 1520,
+                    "rank": "Specialist",
+                    "contestsParticipated": 45,
+                    "badge": "🎯"
+                }
+            }
+        ],
+        "summary": {
+            "totalProblems": 1050,
+            "contestsParticipated": 45,
+            "globalRank": "Top 15%",
+            "streak": 120
+        }
+    },
+    "footer": {
+        "brand": {
+            "name": "PS",
+            "tagline": "Full Stack Developer crafting digital experiences",
+            "gradient": "from-blue-600 via-purple-600 to-pink-600"
+        },
+        "quickLinks": {
+            "title": "Quick Links",
+            "links": [
+                {
+                    "label": "About",
+                    "href": "#about"
+                },
+                {
+                    "label": "Skills",
+                    "href": "#skills"
+                },
+                {
+                    "label": "Projects",
+                    "href": "#projects"
+                },
+                {
+                    "label": "Contact",
+                    "href": "#contact"
+                }
+            ]
+        },
+        "social": {
+            "title": "Connect",
+            "links": [
+                {
+                    "platform": "GitHub",
+                    "url": "https://github.com/pawansuthar6813",
+                    "icon": "Github",
+                    "color": "text-purple-400",
+                    "hoverColor": "hover:bg-purple-600"
+                },
+                {
+                    "platform": "LinkedIn",
+                    "url": "https://www.linkedin.com/in/pawan-suthar-273329348/",
+                    "icon": "Linkedin",
+                    "color": "text-blue-400",
+                    "hoverColor": "hover:bg-blue-600"
+                },
+                {
+                    "platform": "Email",
+                    "url": "mailto:pawansuthar6813@gmail.com",
+                    "icon": "Mail",
+                    "color": "text-pink-400",
+                    "hoverColor": "hover:bg-pink-600"
+                }
+            ]
+        },
+        "copyright": {
+            "name": "Pawan Suthar",
+            "text": "All rights reserved. | Designed & Built with"
+        }
+    }
+}

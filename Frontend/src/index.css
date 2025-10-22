@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Ensure dark mode works based on system preference */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+  }
+}
+
+/* Force proper backgrounds regardless of browser theme */
+html {
+  @apply bg-white dark:bg-gray-900;
+}
+
+body {
+  @apply bg-white dark:bg-gray-900;
+}
